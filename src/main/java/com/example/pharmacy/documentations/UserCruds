@@ -1,0 +1,11 @@
+POST
+posts single user
+post multiple user
+Get
+Get user details by id
+Get all the user's detail
+PUT:
+Updates the users details by id
+Delete:
+Delete the users details by id
+Delete all the users
